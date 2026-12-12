@@ -10,13 +10,13 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm a Computer Science student who builds with **Python**, develops APIs with **FastAPI**, and explores **Machine Learning**. I enjoy solving real problems and I'm constantly sharpening my skills.
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -42,7 +42,7 @@ I'm a Computer Science student who builds with **Python**, develops APIs with **
 
 ---
 
-## 🔨 What I'm Building
+##  What I'm Building
 
 Practical projects that combine software engineering, backend development, and AI.
 
@@ -54,7 +54,7 @@ Practical projects that combine software engineering, backend development, and A
 
 ---
 
-## 🎯 Goal
+##  Goal
 
 To become an **AI Engineer** capable of building and deploying real-world AI systems.
 
