@@ -16,45 +16,33 @@ I'm a Computer Science student who builds with **Python**, develops APIs with **
 
 ---
 
-##  Tech Stack
+## 🚀 Tech Stack
 
 <div align="center">
 
 ### Languages & Tools
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/><br/><sub><b>Git</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
-  </tr>
-</table>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
 ### Backend, Database & Deployment
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=fastapi" width="48" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
-  </tr>
-</table>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### AI & Machine Learning
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=sklearn" width="48" alt="scikit-learn"/><br/><sub><b>scikit-learn</b></sub></td>
-  </tr>
-</table>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 </div>
 
 ---
 
-##  What I'm Building
+## 🔨 What I'm Building
 
 Practical projects that combine software engineering, backend development, and AI.
 
@@ -66,7 +54,7 @@ Practical projects that combine software engineering, backend development, and A
 
 ---
 
-##  Goal
+## 🎯 Goal
 
 To become an **AI Engineer** capable of building and deploying real-world AI systems.
 
@@ -74,6 +62,6 @@ To become an **AI Engineer** capable of building and deploying real-world AI sys
 
 <div align="center">
 
-**Learn. Build. Break. Improve. Repeat. **
+**Learn. Build. Break. Improve. Repeat. 🚀**
 
 </div>
