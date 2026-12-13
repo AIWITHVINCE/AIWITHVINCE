@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Vincent 👋
+# Hi, I'm Vincent 
 
 ### Aspiring AI Engineer · Backend Developer
 
@@ -62,6 +62,6 @@ To become an **AI Engineer** capable of building and deploying real-world AI sys
 
 <div align="center">
 
-**Learn. Build. Break. Improve. Repeat. 🚀**
+**Learn. Build. Break. Improve. Repeat. **
 
 </div>
